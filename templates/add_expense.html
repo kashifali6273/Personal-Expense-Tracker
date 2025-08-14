@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+{% block title %}Add Expense{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="card shadow-sm border-0">
+    <div class="card-body p-4">
+      <h3 class="text-center text-primary mb-4">➕ Add New Expense</h3>
+
+      <form method="POST">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Date</label>
+            <input type="date" class="form-control" name="date" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Category</label>
+            <input type="text" class="form-control" name="category" placeholder="e.g. Groceries" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Amount (PKR)</label>
+            <input type="number" class="form-control" name="amount" step="0.01" placeholder="e.g. 500.00" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label fw-semibold">Description</label>
+            <input type="text" class="form-control" name="description" placeholder="Optional note" required>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <button type="submit" class="btn btn-primary w-100">💾 Save Expense</button>
+        </div>
+      </form>
+
+      <div class="text-center mt-3">
+        <a href="{{ url_for('dashboard') }}" class="btn btn-link text-decoration-none">⬅️ Back to Dashboard</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,76 @@
+{% extends "layout.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <h2 class="text-center mb-4 text-primary">📊 Welcome to Your Dashboard</h2>
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    <!-- Add Expense -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">➕ Add Expense</h5>
+          <p class="card-text flex-grow-1">Log your daily spending quickly and easily.</p>
+          <a href="{{ url_for('add_expense') }}" class="btn btn-outline-primary mt-auto w-100">Add Expense</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Expenses -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">📁 View Expenses</h5>
+          <p class="card-text flex-grow-1">Track, filter, and manage your expenses.</p>
+          <a href="{{ url_for('view_expenses') }}" class="btn btn-outline-secondary mt-auto w-100">View Expenses</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Set Budget -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">💼 Set Budget</h5>
+          <p class="card-text flex-grow-1">Plan monthly budgets to stay on track.</p>
+          <a href="{{ url_for('set_budget') }}" class="btn btn-outline-warning mt-auto w-100">Set Budget</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Budget Status -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">📉 Budget Status</h5>
+          <p class="card-text flex-grow-1">Check current month spending vs budget.</p>
+          <a href="{{ url_for('budget_status') }}" class="btn btn-outline-info mt-auto w-100">View Budget Status</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- All Budgets -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">📊 Full Budget Report</h5>
+          <p class="card-text flex-grow-1">Analyze all previous months and spending.</p>
+          <a href="{{ url_for('all_budgets') }}" class="btn btn-outline-info mt-auto w-100">View Report</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logout -->
+    <div class="col">
+      <div class="card shadow-sm border-0 h-100 bg-light">
+        <div class="card-body d-flex flex-column text-center">
+          <h5 class="card-title">🚪 Logout</h5>
+          <p class="card-text flex-grow-1">Exit your account securely.</p>
+          <a href="{{ url_for('logout') }}" class="btn btn-outline-danger mt-auto w-100">Logout</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

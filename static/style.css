@@ -1,0 +1,215 @@
+/* General Layout */
+body {
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h2 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Dashboard Card Styling */
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  border: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #343a40;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+/* Button Styles */
+.btn {
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+/* Hover Enhancements */
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: black;
+}
+
+.btn-outline-info:hover {
+  background-color: #0dcaf0;
+  color: black;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Optional container spacing for pages */
+.container {
+  max-width: 900px;
+}
+
+/* Responsive Typography */
+@media (max-width: 576px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .card-text {
+    font-size: 0.9rem;
+  }
+}
+
+/* login */
+
+/* Login Card Enhancement */
+.card {
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+input::placeholder {
+  color: #adb5bd;
+}
+
+/* register */
+
+/* Already included styles — add only if missing */
+input::placeholder {
+  color: #adb5bd;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.card {
+  border-radius: 16px;
+  transition: all 0.2s ease-in-out;
+}
+/* navbar */
+
+.navbar {
+  font-size: 1.1rem;
+}
+
+/* Navbar link base styles */
+.nav-link {
+  position: relative;
+  color: #333;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+/* Underline hover effect */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 4px;
+  left: 50%;
+  background-color: #0d6efd;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+/* Expand underline on hover */
+.nav-link:hover::after {
+  width: 60%;
+}
+
+/* Change text color on hover */
+.nav-link:hover {
+  color: #0d6efd;
+}
+
+.navbar-brand img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Table Wrapper Styling */
+.table-wrapper {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: auto; /* This is important for horizontal scroll */
+  scrollbar-gutter: stable;
+  width: 100%;
+}
+
+/* Ensure table can overflow horizontally */
+.table-wrapper table {
+  width: 100%;
+  min-width: 600px; /* Force horizontal scroll on small screens */
+  table-layout: auto;
+}
+
+/* Sticky header styling */
+.table thead.sticky-top {
+  background-color: #cfe2ff;
+  z-index: 1;
+}
+
+/* Responsive Scroll Height for Different Screens */
+@media (max-width: 992px) {
+  .table-wrapper {
+    max-height: 450px;
+  }
+}
+
+@media (max-width: 576px) {
+  .table-wrapper {
+    max-height: 550px;
+  }
+}
+
+/* Webkit Scrollbar Styling */
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background-color: #adb5bd;
+  border-radius: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+

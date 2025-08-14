@@ -1,0 +1,44 @@
+{% extends "layout.html" %}
+{% block title %}Edit Expense{% endblock %}
+
+{% block content %}
+<div class="container mt-3">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-5">
+      <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body px-4 pt-3 pb-2">
+          <h4 class="text-center text-primary mb-3">✏️ Edit Expense</h4>
+
+          <form method="POST">
+            <div class="mb-2">
+              <label for="date" class="form-label small">📅 Date</label>
+              <input type="date" class="form-control form-control-sm rounded-3" id="date" name="date" value="{{ expense.date }}" required>
+            </div>
+
+            <div class="mb-2">
+              <label for="category" class="form-label small">📂 Category</label>
+              <input type="text" class="form-control form-control-sm rounded-3" id="category" name="category" value="{{ expense.category }}" required>
+            </div>
+
+            <div class="mb-2">
+              <label for="amount" class="form-label small">💰 Amount</label>
+              <input type="number" step="0.01" class="form-control form-control-sm rounded-3" id="amount" name="amount" value="{{ expense.amount }}" required>
+            </div>
+
+            <div class="mb-2">
+              <label for="description" class="form-label small">📝 Description</label>
+              <input type="text" class="form-control form-control-sm rounded-3" id="description" name="description" value="{{ expense.description }}">
+            </div>
+
+            <button type="submit" class="btn btn-success w-100 btn-sm rounded-pill fw-semibold shadow-sm mt-2">💾 Update Expense</button>
+          </form>
+
+          <div class="text-center mt-3 mb-1">
+            <a href="{{ url_for('view_expenses') }}" class="btn btn-link text-decoration-none small">⬅️ Back to Expenses</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
