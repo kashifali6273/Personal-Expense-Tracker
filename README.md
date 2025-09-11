@@ -80,7 +80,7 @@ Personal-Expense-Tracker/
 ## Screenshots
 
 ## Login
-| ![Login](Screenshots_of_app/login.png) 
+| ![Login](Screenshots_of_app/Login.png) 
 ---------------------------------------------
 ## Register
 | ![Login](Screenshots_of_app/Register.png) 
